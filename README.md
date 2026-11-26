@@ -6,9 +6,9 @@ With Winc Events you can add events on the events page, while on the event page 
 
 This was not really a requirement for the project but more of a personal challenge to experiment with customizing default configurations of Chakra UI and to give the website a bit more personality instead of completely relying on Chakra's default design tokens. The colors are adjusted for Light & Dark mode. The user can switch between Light & Dark mode by clicking the moon/sun icon.
 
-CategoryId badges are purposely designed as pill badges to keep them visually seperate from looking like the event button(s). The Add Event button stands out with a vibrant purple in both Light & Dark mode as it is a key component to the functionality of the app.
+CategoryId badges are purposely designed as pill badges to keep them visually separate from looking like the event button(s). The Add Event button stands out with a vibrant purple in both Light & Dark mode as it is a key component to the functionality of the app.
 
-There were a lot of hurdles and re-reviewing material to better understand how to get past bugs or remembering how to do something correctly, and this is definitely a project I want to refactor the more confident I become with React. Maybe also try it without a UI theme-framework to sharpen my vanilla CSS skills. Or, even crazier, try refactoring this with Astro/other framework instead of React. But that's thinking too far ahead.
+There were a lot of hurdles and re-reviewing material to better understand how to get past bugs or remembering how to do something correctly, and this is definitely a project I want to refactor the more confident I become with React. Maybe even try refactoring this with Astro or a different framework instead of React. But that's thinking too far ahead.
 
 Full transparency: AI has been used only as a debugging tool with the exception of dateTime.js in which I sought help to figure out how to set up (ISO) date and time settings that converts months to string to display months as text on event cards when they are added/edited. This introduced me to pad/padStart, formatting dates/time, date(), and .toLocaleString() which were only briefly/not actively taught in JS FED/ADV modules. The prompt did not use code from my own project and from its example I tried to rework it to best suit this project.
 
