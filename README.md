@@ -12,6 +12,14 @@ There were a lot of hurdles and re-reviewing material to better understand how t
 
 Full transparency: AI has been used only as a debugging tool with the exception of dateTime.js in which I sought help to figure out how to set up (ISO) date and time settings that converts months to string to display months as text on event cards when they are added/edited. This introduced me to pad/padStart, formatting dates/time, date(), and .toLocaleString() which were only briefly/not actively taught in JS FED/ADV modules. The prompt did not use code from my own project and from its example I tried to rework it to best suit this project.
 
+---
+## Live Demo deployed with Vercel
+
+You can view a live demo of the project here: https://wincreact-advancedevents-app.vercel.app/
+If you do not see the events, try refreshing your browser. 
+
+---
+
 ## Run Winc Events App
 
 Winc Events App uses JSON-server for the backend. To run the correct server, use live local port 3000.
