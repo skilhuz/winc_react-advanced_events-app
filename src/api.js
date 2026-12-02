@@ -1,6 +1,6 @@
 // Communications with the JSON server work with this file
-
-const API_URL = "http://localhost:3000";
+// Added vite api url to connect Vercel livedemo with backend on Render (learned in the backend module)
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
 
 // Sends request and throws error with non-OK status
 const request = async (path, options) => {
